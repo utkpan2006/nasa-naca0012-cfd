@@ -150,38 +150,44 @@ Post-processing is done with the MATLAB script in each `aoa_XX/` folder, which r
 
 > **Note:** the Gregory and O'Reilly pressure data were measured at $Re = 3 \times 10^6$, while the simulations run at $Re = 6 \times 10^6$. Small differences in $C_p$ are therefore expected in addition to modelling and far-field effects.
 
-<details>
-<summary><b>α = 0°: C<sub>p</sub>, C<sub>f</sub>, y<sup>+</sup></b></summary>
-<p align="center">
-  <img src="aoa_00/figures/fig_cp_a0.png" width="90%" alt="Cp at 0 degrees">
-</p>
-<p align="center">
-  <img src="aoa_00/figures/fig_cf_a0.png" width="45%" alt="Cf at 0 degrees">
-  <img src="aoa_00/figures/fig_yplus_a0.png" width="45%" alt="y+ at 0 degrees">
-</p>
-</details>
+### α = 0°
 
-<details>
-<summary><b>α = 10°: C<sub>p</sub>, C<sub>f</sub>, y<sup>+</sup></b></summary>
 <p align="center">
-  <img src="aoa_10/figures/fig_cp_a10.png" width="90%" alt="Cp at 10 degrees">
+  <img src="aoa_00/figures/fig_cp_a0.png" width="75%" alt="Surface pressure coefficient at 0 degrees">
 </p>
-<p align="center">
-  <img src="aoa_10/figures/fig_cf_a10.png" width="45%" alt="Cf at 10 degrees">
-  <img src="aoa_10/figures/fig_yplus_a10.png" width="45%" alt="y+ at 10 degrees">
-</p>
-</details>
+<p align="center"><em>Surface pressure coefficient, CFD vs Gregory and O'Reilly</em></p>
 
-<details>
-<summary><b>α = 15°: C<sub>p</sub>, C<sub>f</sub>, y<sup>+</sup></b></summary>
 <p align="center">
-  <img src="aoa_15/figures/fig_cp_a15.png" width="90%" alt="Cp at 15 degrees">
+  <img src="aoa_00/figures/fig_cf_a0.png" width="48%" alt="Skin friction coefficient at 0 degrees">
+  <img src="aoa_00/figures/fig_yplus_a0.png" width="48%" alt="Wall y+ at 0 degrees">
 </p>
+<p align="center"><em>Skin friction coefficient (left) and wall y<sup>+</sup> (right)</em></p>
+
+### α = 10°
+
 <p align="center">
-  <img src="aoa_15/figures/fig_cf_a15.png" width="45%" alt="Cf at 15 degrees">
-  <img src="aoa_15/figures/fig_yplus_a15.png" width="45%" alt="y+ at 15 degrees">
+  <img src="aoa_10/figures/fig_cp_a10.png" width="95%" alt="Surface pressure coefficient at 10 degrees with leading-edge zoom">
 </p>
-</details>
+<p align="center"><em>Surface pressure coefficient with leading-edge zoom, CFD vs Gregory and O'Reilly</em></p>
+
+<p align="center">
+  <img src="aoa_10/figures/fig_cf_a10.png" width="48%" alt="Skin friction coefficient at 10 degrees">
+  <img src="aoa_10/figures/fig_yplus_a10.png" width="48%" alt="Wall y+ at 10 degrees">
+</p>
+<p align="center"><em>Skin friction coefficient (left) and wall y<sup>+</sup> (right)</em></p>
+
+### α = 15°
+
+<p align="center">
+  <img src="aoa_15/figures/fig_cp_a15.png" width="95%" alt="Surface pressure coefficient at 15 degrees with leading-edge zoom">
+</p>
+<p align="center"><em>Surface pressure coefficient with leading-edge zoom, CFD vs Gregory and O'Reilly</em></p>
+
+<p align="center">
+  <img src="aoa_15/figures/fig_cf_a15.png" width="48%" alt="Skin friction coefficient at 15 degrees">
+  <img src="aoa_15/figures/fig_yplus_a15.png" width="48%" alt="Wall y+ at 15 degrees">
+</p>
+<p align="center"><em>Skin friction coefficient (left) and wall y<sup>+</sup> (right)</em></p>
 
 ---
 
