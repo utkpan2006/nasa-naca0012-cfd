@@ -2,7 +2,7 @@
 
 # NACA 0012 Airfoil CFD Validation
 
-**2D RANS validation of the NASA Turbulence Modeling Resource NACA 0012 case using ANSYS Fluent and the $k$-$\omega$ SST model**
+**2D RANS validation of the NASA Turbulence Modeling Resource NACA 0012 case using ANSYS Fluent and the k-ω SST model**
 
 ![Solver](https://img.shields.io/badge/Solver-ANSYS%20Fluent-ffb71b?style=flat-square)
 ![Meshing](https://img.shields.io/badge/Meshing-ANSYS%20Workbench-blue?style=flat-square)
@@ -20,7 +20,7 @@
 This repository documents a validation study of the **NACA 0012 airfoil** at three angles of attack ($0^\circ$, $10^\circ$, $15^\circ$), following the NASA Turbulence Modeling Resource (TMR) case
 [2D NACA 0012 Airfoil Validation](https://tmbwg.github.io/turbmodels/naca0012_val.html).
 
-A structured C-H type mesh (165,000 cells, $y^+ < 1.5$) was built in ANSYS Workbench Meshing and solved in ANSYS Fluent (2D, double precision) with the $k$-$\omega$ SST turbulence model. Surface pressure coefficient $C_p$, skin friction coefficient $C_f$, $y^+$, and the integrated lift and drag coefficients $C_l$, $C_d$ were extracted and compared against the experimental data provided on the TMR page.
+A structured C-H type mesh (165,000 cells, $y^+ < 1.5$) was built in ANSYS Workbench Meshing and solved in ANSYS Fluent (2D, double precision) with the k-ω SST turbulence model. Surface pressure coefficient $C_p$, skin friction coefficient $C_f$, $y^+$, and the integrated lift and drag coefficients $C_l$, $C_d$ were extracted and compared against the experimental data provided on the TMR page.
 
 ## Results at a glance
 
@@ -55,7 +55,7 @@ The full table is stored in [`results/cd_and_cl.xlsx`](results/cd_and_cl.xlsx).
 | Static pressure, $p_\infty$ (absolute) | ≈ 183,000 Pa |
 | Density, $\rho_\infty$ | ≈ 2.127 kg/m³ |
 | Dynamic viscosity, $\mu$ | ≈ $1.846 \times 10^{-5}$ Pa·s (Sutherland, 300 K) |
-| Turbulence model | $k$-$\omega$ SST |
+| Turbulence model | k-ω SST |
 | Freestream turbulence | Intensity 0.1 %, turbulent viscosity ratio 10 |
 
 > $p_\infty$ was chosen so that $Re = 6 \times 10^6$ is recovered with Sutherland viscosity at $M = 0.15$ and $T = 300$ K.
@@ -111,7 +111,7 @@ Named selections: `inlet` (arc), `top`, `bottom`, `outlet`, `airfoil`.
 | Item | Setting |
 |---|---|
 | Solver | Pressure-based, steady, 2D planar, energy equation on, double precision |
-| Viscous model | $k$-$\omega$ SST |
+| Viscous model | k-ω SST |
 | Material | Air, ideal gas, Sutherland viscosity (3 coefficients) |
 | Operating pressure | 0 Pa (all pressures absolute) |
 | Far-field zones | `inlet`, `top`, `bottom`, `outlet`: `pressure-far-field` |
@@ -190,37 +190,6 @@ Post-processing is done with the MATLAB script in each `aoa_XX/` folder, which r
 <p align="center"><em>Skin friction coefficient (left) and wall y<sup>+</sup> (right)</em></p>
 
 ---
-
-## Repository structure
-
-```
-nasa-naca0012-cfd/
-├── README.md
-├── .gitignore
-├── setup/
-│   └── fluent_setup_summary.md      # BCs, solver settings, mesh parameters
-├── mesh/
-│   ├── final_mesh.png
-│   └── mesh_closeup.png
-├── reference/
-│   └── CP_Gregory_expdata.dat       # experimental Cp, source: NASA TMR
-├── results/
-│   ├── cd_and_cl.xlsx
-│   ├── summary_aoa_00.png
-│   ├── summary_aoa_10.png
-│   └── summary_aoa_15.png
-├── aoa_00/
-│   ├── cp_a0.xy
-│   ├── cf_a0.xy
-│   ├── wall_yplus_a0.xy
-│   ├── plot_validation_a0.m
-│   └── figures/
-│       ├── fig_cp_a0.png
-│       ├── fig_cf_a0.png
-│       └── fig_yplus_a0.png
-├── aoa_10/                          # same layout, a10 file names
-└── aoa_15/                          # same layout, a15 file names
-```
 
 ## How to reproduce
 
